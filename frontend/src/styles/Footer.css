@@ -1,0 +1,11 @@
+.footer1{
+    display: flex;
+}
+
+.flink {
+  position: absolute;
+  right: 2%;
+  display: flex;               
+  gap: 20px;                   
+  align-items: center;         
+}

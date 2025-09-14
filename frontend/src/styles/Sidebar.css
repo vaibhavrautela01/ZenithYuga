@@ -1,0 +1,19 @@
+.sidebar {
+  height: 100vh;       
+  padding: 80px;
+  box-sizing: border-box;
+  background-color: #e4758b;
+  color: white;
+}
+
+.sidebutton{
+  margin-top: 100px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 10px;
+    background-color: black;
+}
+
+.sidebutton:hover{
+  background-color: rgb(39, 37, 37);
+}

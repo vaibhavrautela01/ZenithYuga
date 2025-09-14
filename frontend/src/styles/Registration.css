@@ -1,0 +1,68 @@
+.next{
+    background-color: blue;
+  color: white;
+  padding: 5px;
+  font-size: 14px;
+    border-radius: 5px;
+  margin-bottom: 100px;
+  margin-top: 50px;
+width:120px;
+position: relative;
+left:350px;
+
+}
+
+.feedback{
+  margin: 5px;
+    width:400%;
+    height: 90px;
+}
+
+.check{
+  margin-top: 20px;
+}
+
+.back{
+  background-color: rgb(137, 133, 133);
+  color:white;
+  padding: 8px;
+  border-radius: 5px;
+  margin: 15px;
+
+}
+.step1{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  
+ 
+}
+
+.headz{
+    text-align: center;
+    margin-bottom: 20px;
+  color: red;
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 50px;
+}
+
+.b{
+  display: flex;
+}
+
+.text3{
+  padding: 1.5vh 1vw;
+  font-size: 14px;
+  border: 1px solid black;
+}
+
+.textbox{
+    margin:5px;
+    
+}
+
+.text{
+    margin: 5px;
+    width:500px;
+}

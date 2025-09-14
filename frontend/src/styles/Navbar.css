@@ -1,0 +1,50 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  gap: 10px; 
+  flex-wrap: wrap;  
+  background-color: rgb(249, 232, 249);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff4d6d;
+}
+
+.snav {
+  display: flex;
+  list-style: none;
+  gap: 70px;
+}
+
+.snav a {
+  text-decoration: none;
+  color: black;
+  font-weight: 700;
+   font-size: 1.3rem;
+  transition: color 0.3s;
+}
+
+.snav a:hover {
+  color: #ff4d6d;
+}
+
+.call {
+  background: #ff4d6d;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+}
+
+
+
+#call{
+  width:20px;
+  height:20px;
+  margin-right:10px;
+}
